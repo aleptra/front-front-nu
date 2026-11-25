@@ -115,8 +115,21 @@
     "description_short": "Sets the border of the element.",
     "example": "<div border=\"1px solid black\">This div has a black border</div>",
     "see_also": [
+      "bordercolor",
       "radius",
       "boxshadow",
+      "borderbottom",
+      "borderleft",
+      "borderright",
+      "bordertop"
+    ]
+  },
+  "bordercolor": {
+    "category": "style",
+    "description_short": "Sets the color of the border.",
+    "example": "<div border=\"2px solid\" bordercolor=\"red\">Red border</div>",
+    "see_also": [
+      "border",
       "borderbottom",
       "borderleft",
       "borderright",

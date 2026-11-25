@@ -17,6 +17,11 @@
         "description": "Sets the border of the element."
       },
       {
+        "attribute": "bordercolor",
+        "since": "1000000",
+        "description": "Sets the color of the border."
+      },
+      {
         "attribute": "bottom",
         "since": "1001000",
         "description": "Sets the bottom position of the element."
