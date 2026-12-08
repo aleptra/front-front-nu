@@ -1329,7 +1329,7 @@
   "runself": {
     "category": "behavior",
     "description_short": "Re-executes binding and data attributes on the element only.",
-    "example": "<div id=\"start\" alert=\"Run!\" stop=\"alert\"></div>\n<button click=\"runself:#start:[stop]\">Start</button>",
+    "example": "<div id=\"start\" alert=\"Run without bold and uppercase!\" bold uppercase stop=\"alert;bold;uppercase\">Hello world</div>\n<button click=\"runself:#start:[bold][uppercase]\">Start</button>",
     "see_also": [
       "runtree",
       "rerun"
