@@ -153,7 +153,11 @@
   "bold": {
     "category": "style",
     "description_short": "Makes text bold.",
-    "example": "<p bold>This is bold text</p>"
+    "example": "<p bold>This is bold text</p>",
+    "see_also": [
+      "italic",
+      "underline"
+    ]
   },
   "boxshadow": {
     "category": "style",
@@ -726,6 +730,15 @@
     "category": "content",
     "description_short": "Includes another internal HTML file or page fragment into the element.",
     "example": "<div include=\"assets/html/dummy.html\"></div>"
+  },
+  "italic": {
+    "category": "style",
+    "description_short": "Makes text italic.",
+    "example": "<p italic>This is italic text</p>",
+    "see_also": [
+      "bold",
+      "underline"
+    ]
   },
   "insertbeforebegin": {
     "category": "content",
@@ -2024,7 +2037,8 @@
     "description_short": "Underlines text.",
     "example": "<span underline>This text is underlined</span>",
     "see_also": [
-      "bold"
+      "bold",
+      "italic"
     ]
   },
   "unset": {
