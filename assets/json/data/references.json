@@ -308,7 +308,7 @@
       },
       {
         "attribute": "italic",
-        "since": "1000000",
+        "since": "1001000",
         "description": "Makes text italic."
       },
       {
