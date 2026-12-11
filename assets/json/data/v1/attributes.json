@@ -1333,7 +1333,7 @@
   "runtree": {
     "category": "behavior",
     "description_short": "Re-executes binding and data attributes on an element and its descendants.",
-    "example": "<div id=\"start\">\n  <div alert=\"Run 1!\" stop=\"alert\"></div>\n  <div alert=\"Run 2!\" stop=\"alert\"></div>\n</div>\n<button click=\"runtree:#start:[stop]\">Start</button>",
+    "example": "<div id=\"start\" alert=\"Run\">\n  <div alert=\"Run 1!\" stop=\"alert\"></div>\n  <div alert=\"Run 2!\" stop=\"alert\"></div>\n</div>\n<button click=\"runtree:#start\">Start</button>",
     "see_also": [
       "runself",
       "rerun"
@@ -1342,7 +1342,7 @@
   "runself": {
     "category": "behavior",
     "description_short": "Re-executes binding and data attributes on the element only.",
-    "example": "<div id=\"start\" alert=\"Run without bold and uppercase!\" bold uppercase stop=\"alert;bold;uppercase\">Hello world</div>\n<button click=\"runself:#start:[bold][uppercase]\">Start</button>",
+    "example": "<div id=\"start\" alert=\"Run without bold and uppercase!\" bold uppercase stop=\"alert;bold;uppercase\">\n<p alert=\"Run once!\">Hello world</p>\n</div>\n<button click=\"runself:#start:[bold][uppercase]\">Start</button>",
     "see_also": [
       "runtree",
       "rerun"
